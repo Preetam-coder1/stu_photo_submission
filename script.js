@@ -14,7 +14,7 @@ const input = document.getElementById('photoInput');
     function showStatus(message, type) {
       statusBox.className = `show ${type}`;
       messageIcon.textContent = type === 'success' ? '✓' : '!';
-      messageTitle.textContent = type === 'success' ? 'Submission Successful!' : 'Error Occurred!';
+      messageTitle.textContent = type === 'success' ? 'আরেহ মামা !' : 'আরেহ মামা !';
       messageText.textContent = message;
     }
     function closeStatus() { statusBox.className = ''; }
@@ -97,7 +97,7 @@ const input = document.getElementById('photoInput');
         if (hasError) {
           showStatus('Error occurred! Please try again later.', 'error');
         } else {
-          showStatus('Your photos have been submitted successfully!', 'success');
+          showStatus(' ভুল জায়গায় ছবি সাবমিট করসো | ', 'success');
           selectedFiles = [];
           input.value = '';
           previewGrid.innerHTML = '';
